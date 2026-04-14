@@ -1,0 +1,11 @@
+# Web 框架：用于构建 API 服务和自动生成 Swagger 文档
+fastapi
+
+# ASGI 服务器：用于本地启动 FastAPI 项目
+uvicorn[standard]
+
+# 处理表单 / 文件上传时需要的依赖
+python-multipart
+
+# 解析 PDF 文档文本
+pypdf

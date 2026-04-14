@@ -1,0 +1,25 @@
+# Python 编译缓存文件
+__pycache__/
+*.py[cod]
+
+# 测试 / 工具缓存
+.pytest_cache/
+.ruff_cache/
+
+# 虚拟环境目录
+.venv/
+venv/
+
+# 本地私有环境变量文件
+.env
+
+# 测试时产生的临时目录
+tests/.tmp_vector_store/
+
+# 原始数据和索引数据通常不提交到 Git
+data/raw/*
+data/index/*
+
+# 但保留空目录占位文件，避免目录结构丢失
+!data/raw/.gitkeep
+!data/index/.gitkeep
